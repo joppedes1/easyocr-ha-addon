@@ -12,7 +12,8 @@ RUN pip install --no-cache-dir \
     flask==3.0.3 \
     easyocr==1.7.2 \
     pillow \
-    numpy
+    numpy \
+    waitress==3.0.0
 
 RUN python -c "import easyocr; easyocr.Reader(['en'], gpu=False, verbose=False)"
 

@@ -1,5 +1,5 @@
 name: "EasyOCR API"
-version: "1.0.1"
+version: "1.0.2"
 slug: easyocr_api
 description: "EasyOCR HTTP-service voor BSPool LCD OCR (slashed-zero fix)"
 url: "https://github.com/joppedes1/easyocr-ha-addon"
